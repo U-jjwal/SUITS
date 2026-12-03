@@ -1,0 +1,155 @@
+.headline-line {
+  display: inline-block;
+  white-space: nowrap;
+  line-height: inherit;
+}
+
+.headline-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: bottom;
+  line-height: inherit;
+}
+
+.headline-word { display: inline-block; }
+
+.hero-copy h1 {
+  margin-bottom: -.36em;
+  letter-spacing: -.04em;
+  line-height: .95;
+}
+
+body.motion-ready .site-header {
+  animation: header-arrive 700ms cubic-bezier(.2,.7,.2,1) both;
+}
+
+body.motion-ready .headline-word {
+  opacity: 0;
+  transform: translateY(110%);
+  animation: headline-word-arrive 800ms cubic-bezier(.16,1,.3,1) calc(var(--word-index, 0) * 80ms) both;
+}
+
+body.motion-ready .statue {
+  --parallax-y: 0px;
+  animation: statue-arrive 1200ms cubic-bezier(.16,1,.3,1) both;
+}
+
+body.motion-ready .reveal-card {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 750ms ease-out, transform 750ms cubic-bezier(.16,1,.3,1), translate 220ms ease-out;
+}
+
+body.motion-ready .reveal-card.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+body.motion-ready .float-card.is-visible {
+  animation: card-float 5.5s ease-in-out 1.2s infinite;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .float-card:hover {
+    animation-play-state: paused;
+    translate: 0 -4px;
+  }
+}
+
+body.motion-ready .chart-card .bar i {
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 900ms cubic-bezier(.2,.7,.2,1);
+}
+
+body.motion-ready .chart-card.bars-visible .bar i {
+  transform: scaleY(1);
+  transition-delay: calc(var(--bar-index, 0) * 85ms);
+}
+
+.actions .primary,
+.actions .secondary {
+  transition: transform 220ms cubic-bezier(.2,.7,.2,1);
+}
+
+.actions .primary {
+  position: relative;
+  isolation: isolate;
+}
+
+.actions .primary::after {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: 0 9px 22px rgba(242,106,27,.28);
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease-out;
+}
+
+.actions .primary > span,
+.actions .secondary > span {
+  display: inline-block;
+  transition: transform 220ms cubic-bezier(.2,.7,.2,1);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .actions .primary:hover,
+  .actions .secondary:hover { transform: translateY(-2px); }
+
+  .actions .primary:hover::after { opacity: 1; }
+
+  .actions .primary:hover > span,
+  .actions .secondary:hover > span { transform: translate(2px,-2px); }
+}
+
+@keyframes header-arrive {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes headline-word-arrive {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes statue-arrive {
+  from {
+    opacity: 0;
+    transform: translate(-50%,calc(20px + var(--parallax-y))) scale(1.06);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%,var(--parallax-y)) scale(1);
+  }
+}
+
+@keyframes card-float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+
+  .actions .primary,
+  .actions .secondary,
+  .actions .primary::after,
+  .actions .primary > span,
+  .actions .secondary > span,
+  body.motion-ready .site-header,
+  body.motion-ready .headline-word,
+  body.motion-ready .statue,
+  body.motion-ready .reveal-card,
+  body.motion-ready .float-card,
+  body.motion-ready .chart-card .bar i {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  body.motion-ready .headline-word { opacity: 1; transform: none; }
+  body.motion-ready .statue { opacity: 1; transform: translateX(-50%); }
+  body.motion-ready .reveal-card { opacity: 1; transform: none; translate: none; }
+  body.motion-ready .float-card { translate: none; }
+  body.motion-ready .chart-card .bar i { transform: none; }
+}
