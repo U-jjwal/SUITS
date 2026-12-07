@@ -1,0 +1,390 @@
+{
+  "categories": [
+    {
+      "id": "property",
+      "title": {
+        "en": "Property & housing",
+        "hi": "संपत्ति और आवास"
+      },
+      "area": "Property Law",
+      "description": {
+        "en": "Ownership, land, rent and tenancy.",
+        "hi": "मालिकाना हक, ज़मीन, किराया और किरायेदारी।"
+      }
+    },
+    {
+      "id": "consumer",
+      "title": {
+        "en": "Consumer concerns",
+        "hi": "उपभोक्ता समस्याएँ"
+      },
+      "area": "Consumer Law",
+      "description": {
+        "en": "Purchases, refunds and services.",
+        "hi": "खरीदारी, रिफ़ंड और सेवाएँ।"
+      }
+    },
+    {
+      "id": "employment",
+      "title": {
+        "en": "Work & employment",
+        "hi": "काम और रोज़गार"
+      },
+      "area": "Employment Law",
+      "description": {
+        "en": "Pay, workplace and employment terms.",
+        "hi": "वेतन, कार्यस्थल और नौकरी की शर्तें।"
+      }
+    },
+    {
+      "id": "family",
+      "title": {
+        "en": "Family matters",
+        "hi": "पारिवारिक मामले"
+      },
+      "area": "Family Law",
+      "description": {
+        "en": "Marriage, separation and family concerns.",
+        "hi": "विवाह, अलगाव और पारिवारिक समस्याएँ।"
+      }
+    },
+    {
+      "id": "criminal",
+      "title": {
+        "en": "Police & criminal matters",
+        "hi": "पुलिस और आपराधिक मामले"
+      },
+      "area": "Criminal Law",
+      "description": {
+        "en": "Police paperwork and criminal proceedings.",
+        "hi": "पुलिस के दस्तावेज़ और आपराधिक कार्यवाही।"
+      }
+    },
+    {
+      "id": "money",
+      "title": {
+        "en": "Money & agreements",
+        "hi": "पैसा और समझौते"
+      },
+      "area": "Civil Law",
+      "description": {
+        "en": "Payments, loans and written agreements.",
+        "hi": "भुगतान, ऋण और लिखित समझौते।"
+      }
+    }
+  ],
+  "guides": [
+    {
+      "id": "property",
+      "title": {
+        "en": "Preparing for a property conversation",
+        "hi": "संपत्ति से जुड़ी बातचीत की तैयारी"
+      },
+      "description": {
+        "en": "Bring the story and the paperwork together before speaking to an advocate.",
+        "hi": "वकील से बात करने से पहले घटनाओं और दस्तावेज़ों को एक जगह रखें।"
+      },
+      "status": "draft",
+      "reviewer": null,
+      "reviewedAt": null,
+      "sources": [
+        {
+          "label": "NALSA — legal assistance",
+          "url": "https://nalsa.gov.in/"
+        }
+      ],
+      "steps": [
+        {
+          "title": {
+            "en": "Write a simple timeline",
+            "hi": "एक सरल समयरेखा लिखें"
+          },
+          "body": {
+            "en": "Note the property location, people involved and dates you can confirm. Separate what you know from what you are unsure about.",
+            "hi": "संपत्ति का स्थान, संबंधित लोगों और ज्ञात तारीखों को लिखें। जो बातें निश्चित नहीं हैं, उन्हें अलग लिखें।"
+          }
+        },
+        {
+          "title": {
+            "en": "Gather existing records",
+            "hi": "मौजूदा रिकॉर्ड जुटाएँ"
+          },
+          "body": {
+            "en": "Keep copies of agreements, payment receipts and notices together. Retain the originals safely.",
+            "hi": "समझौतों, भुगतान रसीदों और नोटिस की प्रतियाँ एक जगह रखें। मूल दस्तावेज़ सुरक्षित रखें।"
+          }
+        },
+        {
+          "title": {
+            "en": "Discuss the available routes",
+            "hi": "उपलब्ध रास्तों पर चर्चा करें"
+          },
+          "body": {
+            "en": "An advocate can assess which authority or process applies to your location and documents. Ask about deadlines and costs before deciding.",
+            "hi": "वकील आपके स्थान और दस्तावेज़ों के अनुसार प्रक्रिया बता सकते हैं। निर्णय से पहले समय-सीमा और खर्च पूछें।"
+          }
+        }
+      ],
+      "checklist": [
+        {
+          "id": "property-0",
+          "label": {
+            "en": "Ownership or tenancy documents",
+            "hi": "मालिकाना या किरायेदारी के दस्तावेज़"
+          }
+        },
+        {
+          "id": "property-1",
+          "label": {
+            "en": "Payment receipts",
+            "hi": "भुगतान की रसीदें"
+          }
+        },
+        {
+          "id": "property-2",
+          "label": {
+            "en": "Notices and correspondence",
+            "hi": "नोटिस और पत्राचार"
+          }
+        },
+        {
+          "id": "property-3",
+          "label": {
+            "en": "Dated timeline of events",
+            "hi": "घटनाओं की तारीखवार सूची"
+          }
+        }
+      ],
+      "glossary": [
+        {
+          "term": {
+            "en": "Agreement",
+            "hi": "समझौता"
+          },
+          "definition": {
+            "en": "A record of terms agreed between parties.",
+            "hi": "पक्षों के बीच तय शर्तों का रिकॉर्ड।"
+          }
+        },
+        {
+          "term": {
+            "en": "Notice",
+            "hi": "नोटिस"
+          },
+          "definition": {
+            "en": "A formal communication; its effect depends on its contents and applicable law.",
+            "hi": "एक औपचारिक सूचना; इसका प्रभाव विषय और लागू कानून पर निर्भर करता है।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "consumer",
+      "title": {
+        "en": "Getting your purchase records ready",
+        "hi": "खरीदारी के रिकॉर्ड तैयार करें"
+      },
+      "description": {
+        "en": "A clear record can make a conversation about a purchase easier.",
+        "hi": "स्पष्ट रिकॉर्ड खरीदारी से जुड़ी बातचीत को आसान बना सकता है।"
+      },
+      "status": "draft",
+      "reviewer": null,
+      "reviewedAt": null,
+      "sources": [
+        {
+          "label": "National Consumer Helpline",
+          "url": "https://consumerhelpline.gov.in/public/"
+        }
+      ],
+      "steps": [
+        {
+          "title": {
+            "en": "Record what happened",
+            "hi": "घटना लिखें"
+          },
+          "body": {
+            "en": "Note what you ordered, what you received and the dates. Keep the product or service description if available.",
+            "hi": "क्या खरीदा, क्या मिला और कब मिला, लिखें। उपलब्ध हो तो उत्पाद या सेवा का विवरण रखें।"
+          }
+        },
+        {
+          "title": {
+            "en": "Keep a communication trail",
+            "hi": "बातचीत का रिकॉर्ड रखें"
+          },
+          "body": {
+            "en": "Collect receipts, support messages and any response from the seller. Avoid sharing payment credentials or OTPs.",
+            "hi": "रसीदें, सहायता संदेश और विक्रेता का जवाब रखें। भुगतान की गोपनीय जानकारी या OTP साझा न करें।"
+          }
+        },
+        {
+          "title": {
+            "en": "Explore support",
+            "hi": "सहायता के विकल्प देखें"
+          },
+          "body": {
+            "en": "The National Consumer Helpline offers a grievance channel. An advocate can explain whether a legal proceeding is appropriate.",
+            "hi": "राष्ट्रीय उपभोक्ता हेल्पलाइन शिकायत का माध्यम देती है। वकील कानूनी कार्यवाही की उपयुक्तता समझा सकते हैं।"
+          }
+        }
+      ],
+      "checklist": [
+        {
+          "id": "consumer-0",
+          "label": {
+            "en": "Invoice or order confirmation",
+            "hi": "बिल या ऑर्डर की पुष्टि"
+          }
+        },
+        {
+          "id": "consumer-1",
+          "label": {
+            "en": "Payment record",
+            "hi": "भुगतान का रिकॉर्ड"
+          }
+        },
+        {
+          "id": "consumer-2",
+          "label": {
+            "en": "Product or service details",
+            "hi": "उत्पाद या सेवा का विवरण"
+          }
+        },
+        {
+          "id": "consumer-3",
+          "label": {
+            "en": "Messages and complaint reference",
+            "hi": "संदेश और शिकायत संदर्भ"
+          }
+        }
+      ],
+      "glossary": [
+        {
+          "term": {
+            "en": "Grievance",
+            "hi": "शिकायत"
+          },
+          "definition": {
+            "en": "A concern raised about a product or service.",
+            "hi": "उत्पाद या सेवा से जुड़ी समस्या की शिकायत।"
+          }
+        },
+        {
+          "term": {
+            "en": "Invoice",
+            "hi": "बिल"
+          },
+          "definition": {
+            "en": "A record of the goods or services billed.",
+            "hi": "वस्तुओं या सेवाओं के शुल्क का रिकॉर्ड।"
+          }
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": {
+        "en": "Preparing to discuss a workplace issue",
+        "hi": "कार्यस्थल की समस्या पर चर्चा की तैयारी"
+      },
+      "description": {
+        "en": "Organise your employment records and the questions you want answered.",
+        "hi": "नौकरी के रिकॉर्ड और अपने सवाल व्यवस्थित करें।"
+      },
+      "status": "draft",
+      "reviewer": null,
+      "reviewedAt": null,
+      "sources": [
+        {
+          "label": "Ministry of Labour & Employment",
+          "url": "https://labour.gov.in/"
+        }
+      ],
+      "steps": [
+        {
+          "title": {
+            "en": "Describe the concern",
+            "hi": "समस्या लिखें"
+          },
+          "body": {
+            "en": "Write a factual summary of the issue and key dates without including unnecessary personal details about colleagues.",
+            "hi": "मुख्य तारीखों सहित तथ्यों पर आधारित सार लिखें। सहकर्मियों का अनावश्यक निजी विवरण न जोड़ें।"
+          }
+        },
+        {
+          "title": {
+            "en": "Collect your own records",
+            "hi": "अपने रिकॉर्ड जुटाएँ"
+          },
+          "body": {
+            "en": "Gather your offer letter, relevant payslips and communications you are authorised to retain.",
+            "hi": "नियुक्ति पत्र, संबंधित वेतन पर्चियाँ और वे संदेश रखें जिन्हें रखने का अधिकार आपको है।"
+          }
+        },
+        {
+          "title": {
+            "en": "Ask which route applies",
+            "hi": "लागू प्रक्रिया पूछें"
+          },
+          "body": {
+            "en": "Your employment terms, role and location can affect the available process. Ask an advocate about options, deadlines and fees.",
+            "hi": "नौकरी की शर्तें, भूमिका और स्थान प्रक्रिया को प्रभावित कर सकते हैं। वकील से विकल्प, समय-सीमा और शुल्क पूछें।"
+          }
+        }
+      ],
+      "checklist": [
+        {
+          "id": "employment-0",
+          "label": {
+            "en": "Offer letter or employment contract",
+            "hi": "नियुक्ति पत्र या नौकरी का अनुबंध"
+          }
+        },
+        {
+          "id": "employment-1",
+          "label": {
+            "en": "Relevant payslips",
+            "hi": "संबंधित वेतन पर्चियाँ"
+          }
+        },
+        {
+          "id": "employment-2",
+          "label": {
+            "en": "Written notices",
+            "hi": "लिखित नोटिस"
+          }
+        },
+        {
+          "id": "employment-3",
+          "label": {
+            "en": "Relevant workplace communications",
+            "hi": "संबंधित कार्यस्थल संदेश"
+          }
+        }
+      ],
+      "glossary": [
+        {
+          "term": {
+            "en": "Contract",
+            "hi": "अनुबंध"
+          },
+          "definition": {
+            "en": "An agreement that sets out terms between parties.",
+            "hi": "पक्षों के बीच शर्तें बताने वाला समझौता।"
+          }
+        },
+        {
+          "term": {
+            "en": "Payslip",
+            "hi": "वेतन पर्ची"
+          },
+          "definition": {
+            "en": "A statement of pay and deductions for a pay period.",
+            "hi": "एक अवधि के वेतन और कटौतियों का विवरण।"
+          }
+        }
+      ]
+    }
+  ]
+}

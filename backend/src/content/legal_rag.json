@@ -1,0 +1,206 @@
+[
+  {
+    "id": "rera-delay",
+    "practiceArea": "Property Law",
+    "title": "RERA Builder Delay & Refund Rights",
+    "citation": "Real Estate (Regulation and Development) Act, 2016 — Section 18",
+    "keywords": [
+      "rera",
+      "builder",
+      "delay",
+      "possession",
+      "flat",
+      "apartment",
+      "refund",
+      "interest",
+      "allotment",
+      "homebuyer"
+    ],
+    "content": "Section 18 provides remedies when a promoter fails to complete or give possession as agreed: withdrawal with refund, prescribed interest and compensation, or interest for delay if the allottee stays. Section 31 permits complaints. State rules determine procedure and interest; distinguish the authority from the adjudicating officer for compensation.",
+    "sourceUrl": "https://www.indiacode.nic.in/indiacode/handle/123456789/2158",
+    "reviewedAt": "2026-12-08"
+  },
+  {
+    "id": "non-compete",
+    "practiceArea": "Employment & Labour Law",
+    "title": "Post-Employment Non-Compete Clauses",
+    "citation": "Indian Contract Act, 1872 — Section 27",
+    "keywords": [
+      "non-compete",
+      "non compete",
+      "bond",
+      "restrain",
+      "competitor",
+      "esop",
+      "notice period",
+      "employment",
+      "contract"
+    ],
+    "content": "Section 27 generally voids restraints on lawful profession, trade or business, subject to statutory exceptions including sale of goodwill. Employment restrictions, confidentiality and non-solicitation require clause-specific review; do not promise enforceability.",
+    "sourceUrl": "https://www.indiacode.nic.in/handle/123456789/12845",
+    "reviewedAt": "2026-12-08"
+  },
+  {
+    "id": "consumer-claim",
+    "practiceArea": "Consumer Protection",
+    "title": "Consumer Complaints & Insurance Rejections",
+    "citation": "Consumer Protection Act, 2019 & IRDAI Policyholders' Regulations",
+    "keywords": [
+      "consumer",
+      "refund",
+      "insurance",
+      "claim",
+      "rejected",
+      "repudiated",
+      "defective",
+      "warranty",
+      "service",
+      "e-jagriti",
+      "ombudsman"
+    ],
+    "content": "Consumers may seek relief for defective goods, deficient services and unfair trade practices through Consumer Commissions. Section 39 includes remedies such as repair, replacement, refund and compensation where established. Section 69 generally sets a two-year limitation from cause of action, with reasoned condonation possible. Check current jurisdiction rules and the consideration paid before selecting a commission.",
+    "sourceUrl": "https://www.indiacode.nic.in/indiacode/handle/123456789/15256",
+    "reviewedAt": "2026-12-08"
+  },
+  {
+    "id": "bns-cheating",
+    "practiceArea": "Criminal Defense",
+    "title": "Cheating and breach of trust",
+    "citation": "BNS 2023, Sections 316 and 318",
+    "keywords": [
+      "bns",
+      "cheating",
+      "fraud",
+      "dishonest",
+      "breach of trust",
+      "धोखाधड़ी"
+    ],
+    "content": "Section 318 addresses cheating through deception and dishonest or fraudulent inducement; section 316 addresses criminal breach of trust involving entrustment. Mere failure to perform a contract does not automatically establish these offences. Dates and evidence of intent matter; check transitional applicability.",
+    "sourceUrl": "https://www.indiacode.nic.in/indiacode/handle/123456789/20062",
+    "reviewedAt": "2026-12-08"
+  },
+  {
+    "id": "bnss-procedure",
+    "practiceArea": "Criminal Defense",
+    "title": "Police notices and information about offences",
+    "citation": "BNSS 2023, Sections 35 and 173",
+    "keywords": [
+      "bnss",
+      "fir",
+      "police",
+      "arrest",
+      "notice",
+      "bail",
+      "पुलिस",
+      "जमानत"
+    ],
+    "content": "Section 35 governs arrest without warrant and notice of appearance where arrest is not required; a notice is not an unconditional guarantee against arrest. Section 173 provides for information concerning cognizable offences irrespective of where the offence occurred; electronic information must be signed within three days. Obtain the notice or FIR and seek case-specific advice.",
+    "sourceUrl": "https://www.indiacode.nic.in/bitstream/123456789/21920/1/the_bharatiya_nagarik_suraksha_sanhita%2C_2023.pdf",
+    "reviewedAt": "2026-12-08"
+  },
+  {
+    "id": "contract-breach",
+    "practiceArea": "Corporate & Startup Law",
+    "title": "Contract formation and breach",
+    "citation": "Indian Contract Act 1872, Sections 10, 73 and 74",
+    "keywords": [
+      "contract",
+      "agreement",
+      "breach",
+      "damages",
+      "penalty",
+      "compensation",
+      "अनुबंध"
+    ],
+    "content": "Section 10 addresses enforceable agreements including free consent, competent parties and lawful consideration and object. Section 73 concerns loss naturally arising from breach or contemplated by the parties, excluding remote loss. Section 74 permits reasonable compensation up to the stipulated sum; a penalty is not automatically payable in full.",
+    "sourceUrl": "https://www.indiacode.nic.in/handle/123456789/12845",
+    "reviewedAt": "2026-12-08"
+  },
+  {
+    "id": "it-identity",
+    "practiceArea": "Cyber & Financial Fraud",
+    "title": "Identity theft and online personation",
+    "citation": "Information Technology Act 2000, Sections 66C and 66D",
+    "keywords": [
+      "it act",
+      "cyber",
+      "otp",
+      "phishing",
+      "identity",
+      "upi",
+      "scam",
+      "hack",
+      "साइबर"
+    ],
+    "content": "Section 66C addresses fraudulent or dishonest use of another person’s electronic signature, password or unique identification feature. Section 66D addresses cheating by personation using communication devices or computer resources. Preserve transaction identifiers and communications. These provisions do not guarantee bank reimbursement.",
+    "sourceUrl": "https://www.indiacode.nic.in/indiacode/handle/123456789/1999",
+    "reviewedAt": "2026-12-08"
+  },
+  {
+    "id": "labour-wages",
+    "practiceArea": "Employment & Labour Law",
+    "title": "Code on Wages, 2019",
+    "citation": "Code on Wages, 2019",
+    "keywords": [
+      "salary",
+      "wages",
+      "minimum wage",
+      "fnf",
+      "वेतन",
+      "सैलरी"
+    ],
+    "content": "Covers minimum wages, wage payment and bonus. Determine the appropriate government, applicable wage notification and employment facts before computing dues. The four Labour Codes took effect on 21 November 2025; check applicable transitional provisions and current central/state rules for the event date.",
+    "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2194018&lang=1&reg=1",
+    "reviewedAt": "2026-12-08"
+  },
+  {
+    "id": "labour-relations",
+    "practiceArea": "Employment & Labour Law",
+    "title": "Industrial Relations Code, 2020",
+    "citation": "Industrial Relations Code, 2020",
+    "keywords": [
+      "termination",
+      "retrenchment",
+      "union",
+      "strike",
+      "labour",
+      "fired"
+    ],
+    "content": "Addresses trade unions, standing orders and industrial disputes. Retrenchment and dispute remedies depend on worker status, establishment coverage and applicable thresholds. The four Labour Codes took effect on 21 November 2025; check applicable transitional provisions and current central/state rules for the event date.",
+    "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2194018&lang=1&reg=1",
+    "reviewedAt": "2026-12-08"
+  },
+  {
+    "id": "labour-security",
+    "practiceArea": "Employment & Labour Law",
+    "title": "Code on Social Security, 2020",
+    "citation": "Code on Social Security, 2020",
+    "keywords": [
+      "gratuity",
+      "pf",
+      "pension",
+      "maternity",
+      "gig",
+      "social security"
+    ],
+    "content": "Addresses social security including provident fund, insurance, gratuity and maternity benefits. Eligibility depends on the relevant chapter, scheme, service history and employment category; do not apply a universal gratuity service threshold. The four Labour Codes took effect on 21 November 2025; check applicable transitional provisions and current central/state rules for the event date.",
+    "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2194018&lang=1&reg=1",
+    "reviewedAt": "2026-12-08"
+  },
+  {
+    "id": "labour-safety",
+    "practiceArea": "Employment & Labour Law",
+    "title": "Occupational Safety, Health and Working Conditions Code, 2020",
+    "citation": "Occupational Safety, Health and Working Conditions Code, 2020",
+    "keywords": [
+      "safety",
+      "factory",
+      "working conditions",
+      "labour codes",
+      "contract labour"
+    ],
+    "content": "Addresses occupational safety, health and working conditions. Coverage, establishment type and appropriate-government rules must be checked for specific duties. The four Labour Codes took effect on 21 November 2025; check applicable transitional provisions and current central/state rules for the event date.",
+    "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2194018&lang=1&reg=1",
+    "reviewedAt": "2026-12-08"
+  }
+]
