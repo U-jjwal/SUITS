@@ -1,12 +1,16 @@
 {
-  "name": "suits-legal-platform",
-  "version": "1.0.0",
+  "name": "suits",
+  "version": "2.0.0",
   "private": true,
   "scripts": {
-    "start": "node server.js",
-    "test": "node --test"
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start",
+    "test": "npm --prefix backend test && npm --prefix frontend test",
+    "test:e2e": "npm --prefix frontend run test:e2e"
   },
   "engines": {
-    "node": ">=22.5.0"
+    "node": ">=22.13"
   }
 }
