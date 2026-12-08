@@ -1,3 +1,4 @@
+const fs = require("node:fs");
 const express = require("express");
 const helmet = require("helmet");
 const { rateLimit } = require("express-rate-limit");
@@ -29,7 +30,7 @@ app.use(
  * Check whether the request Origin header is permitted for state-changing calls.
  * In development, any local loopback port (localhost or 127.0.0.1) is allowed.
  */
-function isAllowedOrigin(origin) {
+function isAllowedOrigin(origin, req) {
   if (!origin) return true;
 
   const configured = (process.env.APP_ORIGIN || "http://localhost:5173")
@@ -38,10 +39,12 @@ function isAllowedOrigin(origin) {
     .filter(Boolean);
 
   if (configured.includes(origin)) return true;
-  if (production) return false;
 
   try {
     const url = new URL(origin);
+    // Allow same-host requests when backend serves the built frontend directly.
+    if (req?.headers?.host && url.host === req.headers.host) return true;
+    if (production) return false;
     return (
       url.protocol === "http:" &&
       (url.hostname === "localhost" || url.hostname === "127.0.0.1")
@@ -57,7 +60,7 @@ app.use("/api", (req, res, next) => {
 
   if (["POST", "PATCH", "PUT", "DELETE"].includes(req.method)) {
     if (
-      !isAllowedOrigin(req.headers.origin) ||
+      !isAllowedOrigin(req.headers.origin, req) ||
       req.headers["sec-fetch-site"] === "cross-site"
     ) {
       return fail(res, 403, "Request origin is not allowed.");
@@ -113,8 +116,11 @@ for (const name of ["auth", "lawyers", "requests", "admin", "advisor", "extras",
 
 app.use("/api", (req, res) => fail(res, 404, "API route not found."));
 
-// 7. Serve built React frontend in single-server / production mode.
-const dist = path.join(root, "frontend/dist");
+// 7. Serve built React frontend (prefer backend/public for standalone backend hosting).
+const bundledPublic = path.join(__dirname, "../public");
+const dist = fs.existsSync(path.join(bundledPublic, "index.html"))
+  ? bundledPublic
+  : path.join(root, "frontend/dist");
 app.use(express.static(dist));
 
 app.get("/{*path}", (req, res, next) => {

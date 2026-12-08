@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#f7f1ea"/>
+      <stop offset="100%" stop-color="#e0d5c7"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bg)"/>
+  <!-- Hair back -->
+  <path d="M64 114c0-42 24-66 56-66s56 24 56 66c0 28-8 52-14 66H78c-6-14-14-38-14-66z" fill="#241c17"/>
+  <!-- Blazer -->
+  <path d="M26 240c8-45 42-65 94-65s86 20 94 65z" fill="#2b2726"/>
+  <path d="M97 175l23 32 23-32z" fill="#faf8f4"/>
+  <path d="M111 190h7v28h-7zm11 0h7v28h-7z" fill="#ffffff" stroke="#d9d5cc" stroke-width="0.8"/>
+  <!-- Neck -->
+  <rect x="104" y="144" width="32" height="34" rx="14" fill="#dfaa87"/>
+  <!-- Face -->
+  <path d="M79 104c0-27 18-45 41-45s41 18 41 45c0 28-18 47-41 47s-41-19-41-47z" fill="#eab592"/>
+  <!-- Hair front -->
+  <path d="M78 98c4-24 22-40 44-40 22 0 36 16 39 40-10-16-24-22-42-22-18 0-32 8-41 22z" fill="#241c17"/>
+  <!-- Brows & eyes -->
+  <path d="M93 98c4-3 10-3 14 0M133 98c4-3 10-3 14 0" stroke="#241c17" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <circle cx="100" cy="107" r="3.4" fill="#241c17"/>
+  <circle cx="140" cy="107" r="3.4" fill="#241c17"/>
+  <!-- Nose & smile -->
+  <path d="M120 107v14c0 2-2 3-4 3" stroke="#c38967" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M107 132c8 6 18 6 26 0" stroke="#a65748" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+</svg>
