@@ -5,6 +5,7 @@ const { rateLimit } = require("express-rate-limit");
 const path = require("node:path");
 
 const { root, production } = require("./config");
+const { connectDatabase } = require("./database");
 const { verifyToken, cookieToken } = require("./modules/session");
 const { fail } = require("./middleware/response");
 
@@ -91,8 +92,9 @@ app.use(
   }),
 );
 
-// 4. Attach authenticated user (if a valid session cookie is present).
+// 4. Ensure MongoDB is connected (for serverless platforms like Vercel) and attach user.
 app.use("/api", async (req, res, next) => {
+  await connectDatabase();
   req.user = await verifyToken(cookieToken(req));
   next();
 });
