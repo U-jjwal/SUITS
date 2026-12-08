@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#f2ece4"/>
+      <stop offset="100%" stop-color="#d7cec0"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bg)"/>
+  <!-- Shoulders / Coat -->
+  <path d="M22 240c10-48 44-68 98-68s88 20 98 68z" fill="#1c231b"/>
+  <!-- White shirt & advocate bands -->
+  <path d="M94 172l26 38 26-38z" fill="#ffffff"/>
+  <path d="M111 190h7v30h-7zm11 0h7v30h-7z" fill="#faf8f4" stroke="#d5d1c8" stroke-width="0.8"/>
+  <!-- Neck -->
+  <rect x="103" y="142" width="34" height="34" rx="14" fill="#c98e68"/>
+  <!-- Ears -->
+  <ellipse cx="76" cy="110" rx="6" ry="11" fill="#c98e68"/>
+  <ellipse cx="164" cy="110" rx="6" ry="11" fill="#c98e68"/>
+  <!-- Face -->
+  <path d="M78 102c0-28 18-46 42-46s42 18 42 46c0 29-18 49-42 49s-42-20-42-49z" fill="#d69c76"/>
+  <!-- Hair -->
+  <path d="M76 98c0-32 20-50 44-50 26 0 44 18 44 48-6-16-20-24-44-24-22 0-36 8-44 26z" fill="#1e1b18"/>
+  <!-- Brows & eyes -->
+  <path d="M91 96c5-3 12-3 16 0M133 96c5-3 12-3 16 0" stroke="#1e1b18" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="99" cy="105" r="3.5" fill="#1e1b18"/>
+  <circle cx="141" cy="105" r="3.5" fill="#1e1b18"/>
+  <!-- Nose & smile -->
+  <path d="M120 105v15c0 2-2 3-4 3" stroke="#af7450" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M106 131c9 6 19 6 28 0" stroke="#8a4b3c" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+</svg>

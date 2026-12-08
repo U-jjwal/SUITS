@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#f5efe6"/>
+      <stop offset="100%" stop-color="#ddd4c6"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bg)"/>
+  <!-- Hair back -->
+  <path d="M62 115c0-42 26-66 58-66s58 24 58 66c0 34-10 62-16 74H78c-6-12-16-40-16-74z" fill="#1e1b18"/>
+  <!-- Shoulders / Blazer -->
+  <path d="M26 240c8-46 42-66 94-66s86 20 94 66z" fill="#1f2523"/>
+  <!-- White advocate collar & bands -->
+  <path d="M96 174l24 34 24-34z" fill="#faf8f4"/>
+  <path d="M111 190h7v28h-7zm11 0h7v28h-7z" fill="#ffffff" stroke="#d9d5cc" stroke-width="0.8"/>
+  <!-- Neck -->
+  <rect x="104" y="144" width="32" height="34" rx="14" fill="#d9a17c"/>
+  <!-- Face -->
+  <path d="M78 104c0-28 18-46 42-46s42 18 42 46c0 28-18 48-42 48s-42-20-42-48z" fill="#e2ab87"/>
+  <!-- Hair front -->
+  <path d="M76 100c2-32 22-48 46-48 26 0 42 18 42 46-8-18-24-26-44-26-20 0-34 10-44 28z" fill="#1e1b18"/>
+  <!-- Eyes & brows -->
+  <path d="M92 98c4-3 10-3 14 0M134 98c4-3 10-3 14 0" stroke="#2a1f1a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <circle cx="99" cy="107" r="3.4" fill="#241b17"/>
+  <circle cx="141" cy="107" r="3.4" fill="#241b17"/>
+  <!-- Nose & warm smile -->
+  <path d="M120 107v14c0 2-2 3-4 3" stroke="#be8360" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M107 132c8 6 18 6 26 0" stroke="#9e5544" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <!-- Subtle earrings -->
+  <circle cx="77" cy="118" r="3" fill="#d4af37"/>
+  <circle cx="163" cy="118" r="3" fill="#d4af37"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#f1ede6"/>
+      <stop offset="100%" stop-color="#d5cfc3"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bg)"/>
+  <!-- Coat -->
+  <path d="M22 240c10-48 44-68 98-68s88 20 98 68z" fill="#181b19"/>
+  <path d="M94 172l26 38 26-38z" fill="#ffffff"/>
+  <path d="M111 190h7v30h-7zm11 0h7v30h-7z" fill="#faf8f4" stroke="#d5d1c8" stroke-width="0.8"/>
+  <!-- Neck -->
+  <rect x="103" y="142" width="34" height="34" rx="14" fill="#cf9874"/>
+  <!-- Ears -->
+  <ellipse cx="76" cy="110" rx="6" ry="11" fill="#cf9874"/>
+  <ellipse cx="164" cy="110" rx="6" ry="11" fill="#cf9874"/>
+  <!-- Face -->
+  <path d="M78 102c0-28 18-46 42-46s42 18 42 46c0 29-18 49-42 49s-42-20-42-49z" fill="#dca47f"/>
+  <!-- Beard -->
+  <path d="M80 116c2 22 18 36 40 36s38-14 40-36c-4 14-14 24-40 24s-36-10-40-24z" fill="#2c2825" opacity="0.85"/>
+  <!-- Hair with subtle silver temples -->
+  <path d="M76 98c0-32 20-48 44-48 26 0 44 16 44 48-8-16-22-24-44-24-22 0-36 8-44 24z" fill="#252220"/>
+  <!-- Brows & eyes -->
+  <path d="M91 96c5-3 12-3 16 0M133 96c5-3 12-3 16 0" stroke="#252220" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="99" cy="105" r="3.4" fill="#1e1b18"/>
+  <circle cx="141" cy="105" r="3.4" fill="#1e1b18"/>
+  <!-- Nose & mouth -->
+  <path d="M120 105v15c0 2-2 3-4 3" stroke="#b67d59" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M108 131c8 4 16 4 24 0" stroke="#8b4d3e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>
